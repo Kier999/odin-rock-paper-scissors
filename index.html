@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Rock Paper Scissors</h1>
+        <p>The Odin Project | JavaScript Foundations</p>
+    </header>
+
+    <main class="game">
+        <h2 id="result" aria-live="polite">Choose your move!</h2>
+        <p id="round-info">First to 5 points wins the game.</p>
+
+        <div class="scoreboard">
+            <div class="score-card">
+                <h3>Player</h3>
+                <div class="choice-icon" id="player-choice">❔</div>
+                <p id="player-score">0</p>
+            </div>
+
+            <div class="score-card">
+                <h3>Computer</h3>
+                <div class="choice-icon" id="computer-choice">❔</div>
+                <p id="computer-score">0</p>
+            </div>
+        </div>
+
+        <div class="choices">
+            <button class="choice" data-choice="rock">
+                <span>✊</span>
+                Rock
+            </button>
+
+            <button class="choice" data-choice="paper">
+                <span>✋</span>
+                Paper
+            </button>
+
+            <button class="choice" data-choice="scissors">
+                <span>✌️</span>
+                Scissors
+            </button>
+        </div>
+
+        <button id="restart">Restart Game</button>
+    </main>
+
+    <footer>
+        <p>Created by Kier Villacura</p>
+        <a href="https://github.com/Kier999/odin-rock-paper-scissors">
+            GitHub Repository
+        </a>
+    </footer>
+
+</body>
+</html>
